@@ -106,5 +106,16 @@ h1 .red{color:#dc2626}
 
 </div>
 
+<script>
+(function() {
+  var params = window.location.search;
+  if (!params) return;
+  document.querySelectorAll('a[href*="baking-soda-trick-video"]').forEach(function(link) {
+    var url = link.getAttribute('href');
+    link.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + params.substring(1);
+  });
+})();
+</script>
+
 </body>
 </html>
